@@ -32,7 +32,7 @@ a[href^="mailto:"]{text-transform:none;letter-spacing:0}
 /* Header — black bar, crest mark + stacked type */
 header{background:var(--black);padding:12px 5%;display:flex;justify-content:space-between;align-items:center;gap:24px;border-bottom:3px solid var(--gold);position:relative}
 .brand{display:flex;align-items:center;gap:14px;line-height:1}
-.brand img{display:block;width:58px;height:58px;object-fit:cover}
+.brand img{display:block;width:auto;height:58px;object-fit:contain}
 .brand span{font-family:var(--display);font-size:21px;letter-spacing:2px;color:var(--cream)}
 .brand span em{font-style:normal;color:var(--gold);letter-spacing:6px;font-size:16px}
 nav{display:flex;gap:30px;align-items:center;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;margin-left:auto}
